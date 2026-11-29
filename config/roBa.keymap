@@ -114,29 +114,29 @@
         default_layer {
             bindings = <
 &kp Q             &kp W         &kp E         &kp R               &kp T                                             &kp Y        &kp U  &lt 5 I    &kp O    &lt 5 P
-&mt LCTRL A       &kp S         &kp D         &kp F               &kp G        &kp LS(LG(S))         &kp APOS       &kp H        &kp J  &kp K      &kp L    &mt LEFT_CONTROL MINUS
+&mt LCTRL A       &kp S         &kp D         &kp F               &kp G        &kp LS(LG(S))         &kp APOS       &kp H        &kp J  &kp K      &kp L    &mt RCTRL MINUS
 &mt LEFT_SHIFT Z  &kp X         &kp C         &kp V               &kp B        &kp TAB               &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
 &kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 6 INT_MUHENKAN  &lt 2 SPACE  &lt 3 INT_HENKAN      &kp BACKSPACE  &lt 1 ENTER                             &kp DELETE
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         FUNCTION {
             bindings = <
-&trans  &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS                      &trans  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp TILDE      &kp INT1
-&trans  &kp DOLLAR       &kp PERCENT   &kp CARET             &trans                 &trans      &trans  &trans  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp GRAVE      &kp INT3
-&trans  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans                 &trans      &trans  &trans  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp SEMICOLON  &kp COLON
-&trans  &trans           &trans        &trans                &trans                 &trans      &trans  &trans                                                              &kp UNDERSCORE
+&trans  &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS                      &trans  &kp F7  &kp F8  &kp F9  &kp F10
+&trans  &kp DOLLAR       &kp PERCENT   &kp CARET             &trans                 &trans      &trans  &trans  &kp F4  &kp F5  &kp F6  &kp F11
+&trans  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans                 &trans      &trans  &trans  &kp F1  &kp F2  &kp F3  &kp F12
+&trans  &trans           &trans        &trans                &trans                 &trans      &trans  &trans                          &trans
             >;
         };
 
         NUM {
             bindings = <
-&kp SLASH                &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp MINUS                                           &trans  &kp F7  &kp F8  &kp F9  &kp F12
-&kp ASTERISK             &kp NUMBER_4  &kp NUMBER_8  &kp NUMBER_6  &kp PLUS    &kp LC(LA(KP_NUMBER_0))      &nul_mark  &trans  &kp F4  &kp F5  &kp F6  &kp F11
-&mt LEFT_SHIFT NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &kp EQUAL                    &div_mark  &trans  &kp F1  &kp F2  &kp F3  &kp F10
-&trans                   &kp NUMBER_0  &trans        &trans        &trans      &trans                       &trans     &trans                          &trans
+&kp ASTERISK             &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                              &trans             &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp INTERNATIONAL_3
+&kp SLASH                &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS   &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &kp SEMICOLON
+&mt LEFT_SHIFT NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &kp EQUAL      &div_mark  &trans             &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp GRAVE  &kp UNDERSCORE
+&trans                   &kp NUMBER_0  &trans        &trans        &trans      &trans         &trans     &trans                                                                     &trans
             >;
         };
 
