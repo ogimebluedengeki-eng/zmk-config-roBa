@@ -32,17 +32,17 @@
         compatible = "zmk,combos";
 
         tab {
-            bindings = <&kp TAB>;
+            bindings = <&kp ESC>;
             key-positions = <1 0>;
         };
 
         shift_tab {
             bindings = <&kp LS(TAB)>;
-            key-positions = <1 2>;
+            key-positions = <11 12>;
         };
 
         muhennkann {
-            bindings = <&nul_mark INT_MUHENKAN>;
+            bindings = <&kp TAB>;
             key-positions = <11 10>;
         };
 
