@@ -114,19 +114,10 @@
 &kp Q             &kp W         &kp E         &kp R               &kp T                                             &kp Y        &kp U  &kp I      &kp O    &lt 5 P
 &mt LCTRL A       &kp S         &kp D         &kp F               &kp G        &kp LS(LG(S))         &mkp MB5       &kp H        &kp J  &kp K      &kp L    &mt RCTRL MINUS
 &mt LEFT_SHIFT Z  &kp X         &kp C         &kp V               &kp B        &kp C_MUTE            &mkp MB4       &kp N        &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 6 INT_MUHENKAN  &lt 2 SPACE  &lt 3 INT_HENKAN      &kp BACKSPACE  &lt 1 ENTER                             &kp DELETE
+&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 6 INT_MUHENKAN  &lt 3 SPACE  &lt 1 INT_HENKAN      &kp BACKSPACE  &lt 2 ENTER                             &kp DELETE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
-        };
-
-        ARROW {
-            bindings = <
-&kp ESCAPE        &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &trans                       &trans    &kp LC(LS(TAB))   &kp UP    &kp LC(TAB)        &trans
-&kp HOME          &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END  &trans      &trans  &kp HOME  &kp LEFT          &kp DOWN  &kp RIGHT          &kp END
-&kp LEFT_SHIFT    &kp LG(LS(LEFT_ARROW))  &trans          &kp LG(LS(RIGHT_ARROW))  &trans   &trans      &trans  &trans    &kp LG(LS(LEFT))  &trans    &kp LG(LS(RIGHT))  &kp RSHIFT
-&kp LEFT_CONTROL  &trans                  &trans          &trans                   &trans   &trans      &trans  &trans                                                   &kp RIGHT_CONTROL
-            >;
         };
 
         NUM {
@@ -135,6 +126,15 @@
 &kp ASTERISK             &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS   &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &kp SEMICOLON
 &mt LEFT_SHIFT NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &kp EQUAL      &div_mark  &trans             &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp GRAVE  &kp UNDERSCORE
 &trans                   &kp NUMBER_0  &macro_00     &trans        &trans      &trans         &trans     &trans                                                                     &trans
+            >;
+        };
+
+        ARROW {
+            bindings = <
+&kp ESCAPE        &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &trans                       &trans    &kp LC(LS(TAB))   &kp UP    &kp LC(TAB)        &trans
+&kp HOME          &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END  &trans      &trans  &kp HOME  &kp LEFT          &kp DOWN  &kp RIGHT          &kp END
+&kp LEFT_SHIFT    &kp LG(LS(LEFT_ARROW))  &trans          &kp LG(LS(RIGHT_ARROW))  &trans   &trans      &trans  &trans    &kp LG(LS(LEFT))  &trans    &kp LG(LS(RIGHT))  &kp RSHIFT
+&kp LEFT_CONTROL  &trans                  &trans          &trans                   &trans   &trans      &trans  &trans                                                   &kp RIGHT_CONTROL
             >;
         };
 
