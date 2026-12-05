@@ -140,10 +140,10 @@
 
         NUM {
             bindings = <
-&kp SLASH                &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                                &trans             &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp INTERNATIONAL_3
-&kp ASTERISK             &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS     &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &kp SEMICOLON
-&mt LEFT_SHIFT NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_0  &kp EQUAL      &div_mark  &trans             &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp GRAVE  &kp UNDERSCORE
-&trans                   &kp PERIOD    &trans        &trans        &trans        &trans         &trans     &trans                                                                     &trans
+&kp SLASH                   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                              &trans             &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp INTERNATIONAL_3
+&mt RIGHT_CONTROL ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS   &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &mt RIGHT_CONTROL SEMICOLON
+&mt LEFT_SHIFT NUMBER_0     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &kp EQUAL      &div_mark  &trans             &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp GRAVE  &mt RIGHT_SHIFT UNDERSCORE
+&trans                      &trans        &trans        &trans        &trans      &trans         &trans     &trans                                                                     &trans
             >;
         };
 
