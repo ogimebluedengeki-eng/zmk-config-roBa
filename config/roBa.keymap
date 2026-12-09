@@ -70,6 +70,7 @@
 
     behaviors {
         // ホームポジション・下段の修飾キー用（タイピング誤爆防止＋ショートカット優先）
+
         hrm: home_row_mod {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -93,6 +94,7 @@
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+
             tap-ms = <20>;
         };
     };
@@ -102,10 +104,10 @@
 
         default_layer {
             bindings = <
-&kp Q              &kp W         &kp E         &kp R             &kp T                                             &kp Y        &kp U  &kp I      &kp O    &lt 5 P
-&hrm LCTRL A       &kp S         &kp D         &kp F             &kp G        &kp LS(LG(S))         &mkp MB5       &kp H        &kp J  &kp K      &kp L    &hrm RCTRL MINUS
-&hrm LEFT_SHIFT Z  &kp X         &kp C         &kp V             &kp B        &kp C_MUTE            &mkp MB4       &kp N        &kp M  &kp COMMA  &kp DOT  &hrm RIGHT_SHIFT SLASH
-&kp LCTRL          &kp LEFT_WIN  &kp LEFT_ALT  &lt 6 LANGUAGE_2  &lt 3 SPACE  &lt 2 LANGUAGE_1      &kp BACKSPACE  &lt 1 ENTER                             &kp DELETE
+&kp Q              &kp W         &kp E         &kp R                 &kp T                                             &kp Y        &kp U  &kp I      &kp O    &lt 5 P
+&hrm LCTRL A       &kp S         &kp D         &kp F                 &kp G        &kp LS(LG(S))         &mkp MB5       &kp H        &kp J  &kp K      &kp L    &hrm RCTRL MINUS
+&hrm LEFT_SHIFT Z  &kp X         &kp C         &kp V                 &kp B        &kp C_MUTE            &mkp MB4       &kp N        &kp M  &kp COMMA  &kp DOT  &hrm RIGHT_SHIFT SLASH
+&lt 6 KP_NLCK      &kp LEFT_WIN  &kp LEFT_ALT  &mt LCTRL LANGUAGE_2  &lt 3 SPACE  &lt 2 LANGUAGE_1      &kp BACKSPACE  &lt 1 ENTER                             &kp DELETE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
