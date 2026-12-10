@@ -66,6 +66,24 @@
             label = "MACRO_00";
             wait-ms = <10>;
         };
+
+        macro_id: macro_id {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp NUMBER_1 &kp NUMBER_0 &kp NUMBER_1 &kp NUMBER_2 &kp NUMBER_5 &kp NUMBER_9 &kp NUMBER_5 &kp NUMBER_0>,
+                <&macro_wait_time 50>,
+                <&kp TAB>;
+
+            label = "MACRO_ID";
+        };
+
+        macro_pw: macro_pw {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none &kp N5 &kp N8 &kp N0 &kp N8 &kp N5 &kp N8 &kp N0 &kp N5 &kp LS(H) &kp K &kp N0 &kp N0 &kp N0 &kp N0>;
+            label = "MACRO_PW";
+        };
     };
 
     behaviors {
@@ -133,10 +151,10 @@
 
         NUM {
             bindings = <
-&kp SLASH                   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                              &trans             &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp INTERNATIONAL_3
-&mt RIGHT_CONTROL ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS   &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &mt RIGHT_CONTROL SEMICOLON
-&mt LEFT_SHIFT NUMBER_0     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &kp EQUAL      &div_mark  &trans             &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp GRAVE  &mt RIGHT_SHIFT UNDERSCORE
-&trans                      &trans        &trans        &trans        &trans      &trans         &trans     &trans                                                                     &trans
+&kp SLASH                   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                                &trans             &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp INTERNATIONAL_3
+&mt RIGHT_CONTROL ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS     &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &mt RIGHT_CONTROL SEMICOLON
+&mt LEFT_SHIFT PERIOD       &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_0  &kp EQUAL      &div_mark  &trans             &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp GRAVE  &mt RIGHT_SHIFT UNDERSCORE
+&trans                      &trans        &trans        &trans        &trans        &trans         &trans     &trans                                                                     &trans
             >;
         };
 
@@ -160,10 +178,10 @@
 
         layer_6 {
             bindings = <
-&trans  &trans        &trans        &trans        &trans                           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&trans  &trans        &trans        &trans        &trans  &trans      &trans       &trans        &trans        &trans        &trans        &trans
-&trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans      &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
-&trans  &trans        &trans        &trans        &trans  &trans      &trans       &trans                                                  &bt BT_CLR_ALL
+&trans  &trans     &trans     &trans        &trans                           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+&trans  &trans     &trans     &trans        &trans  &trans      &trans       &trans        &trans        &trans        &trans        &trans
+&trans  &macro_id  &macro_pw  &kp NUMBER_3  &trans  &trans      &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
+&trans  &trans     &trans     &trans        &trans  &trans      &trans       &trans                                                  &bt BT_CLR_ALL
             >;
         };
     };
