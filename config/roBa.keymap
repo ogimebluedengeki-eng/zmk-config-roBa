@@ -136,10 +136,10 @@
 
         ARROW {
             bindings = <
-&trans            &trans        &kp LG(UP)    &trans         &trans                             &trans    &kp LC(LS(TAB))   &kp UP    &kp LC(TAB)        &trans
-&trans            &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(RIGHT)  &trans  &trans      &kp PG_UP      &kp HOME  &kp LEFT          &kp DOWN  &kp RIGHT          &kp END
-&kp LEFT_SHIFT    &trans        &trans        &trans         &trans  &trans      &kp PAGE_DOWN  &trans    &kp LG(LS(LEFT))  &trans    &kp LG(LS(RIGHT))  &kp RSHIFT
-&kp LEFT_CONTROL  &trans        &trans        &trans         &trans  &trans      &trans         &trans                                                   &kp RIGHT_CONTROL
+&trans            &trans        &kp LG(UP)    &trans         &trans                                      &trans    &kp LC(LS(TAB))   &kp UP    &kp LC(TAB)        &trans
+&trans            &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(RIGHT)  &trans  &trans               &kp PG_UP      &kp HOME  &kp LEFT          &kp DOWN  &kp RIGHT          &kp END
+&kp LEFT_SHIFT    &trans        &trans        &trans         &trans  &kp PRINTSCREEN      &kp PAGE_DOWN  &trans    &kp LG(LS(LEFT))  &trans    &kp LG(LS(RIGHT))  &kp RSHIFT
+&kp LEFT_CONTROL  &trans        &trans        &trans         &trans  &trans               &trans         &trans                                                   &kp RIGHT_CONTROL
             >;
         };
 
