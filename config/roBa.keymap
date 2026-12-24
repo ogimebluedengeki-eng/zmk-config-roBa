@@ -105,15 +105,14 @@
     };
 
     behaviors {
-        // ホームポジション・下段の修飾キー用（タイピング誤爆防止＋ショートカット優先）
 
         hrm: home_row_mod {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <240>;
+            tapping-term-ms = <200>;
             quick-tap-ms = <175>;
-            require-prior-idle-ms = <180>;
+            require-prior-idle-ms = <130>;
             bindings = <&kp>, <&kp>;
         };
 
