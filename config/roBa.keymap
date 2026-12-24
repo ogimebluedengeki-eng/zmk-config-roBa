@@ -36,6 +36,16 @@
             bindings = <&kp RS(RCTRL)>;
             key-positions = <20 19>;
         };
+
+        ctrl+c {
+            bindings = <&kt LC(C)>;
+            key-positions = <7 8>;
+        };
+
+        ctrl+b {
+            bindings = <&kp LC(V)>;
+            key-positions = <6 7>;
+        };
     };
 
     macros {
@@ -168,7 +178,7 @@
 
         MOUSE {
             bindings = <
-&trans     &trans  &trans  &trans  &trans                      &trans  &trans     &kp LC(V)    &kp LC(C)  &trans
+&trans     &trans  &trans  &trans  &trans                      &trans  &trans     &trans       &trans     &trans
 &kp LCTRL  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans     &mkp MB1     &mkp MB2   &trans
 &kp LSHFT  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &kp LG(V)  &kp RA(ESC)  &kp RC(W)  &trans
 &trans     &trans  &trans  &trans  &trans  &trans      &trans  &trans                                     &trans
