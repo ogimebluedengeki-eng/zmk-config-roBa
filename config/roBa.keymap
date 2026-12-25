@@ -38,7 +38,7 @@
         };
 
         ctrl+c {
-            bindings = <&kt LC(C)>;
+            bindings = <&kp LC(C)>;
             key-positions = <7 8>;
         };
 
@@ -105,7 +105,6 @@
     };
 
     behaviors {
-
         hrm: home_row_mod {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -168,10 +167,10 @@
 
         NUM {
             bindings = <
-&kp SLASH     &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                                &kp ASTERISK       &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp NON_US_BACKSLASH
-&kt ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS     &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &kp SEMICOLON
-&kp PERIOD    &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_0  &kp EQUAL      &div_mark  &kp EXCLAMATION    &kp AT_SIGN           &kp PERCENT            &kp HASH   &kp UNDERSCORE
-&trans        &trans        &trans        &trans        &trans        &trans         &trans     &trans                                                                     &trans
+&kp SLASH     &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS                              &kp ASTERISK       &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp TILDE  &kp NON_US_BACKSLASH
+&kt ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp MINUS   &trans         &nul_mark  &kp DOUBLE_QUOTES  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON  &kp SEMICOLON
+&kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &kp EQUAL      &div_mark  &kp EXCLAMATION    &kp AT_SIGN           &kp PERCENT            &kp HASH   &kp UNDERSCORE
+&trans        &trans        &trans        &trans        &trans      &trans         &trans     &trans                                                                     &trans
             >;
         };
 
