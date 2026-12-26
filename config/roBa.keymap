@@ -39,7 +39,7 @@
 
         ctrl+c {
             bindings = <&kp C>;
-            key-positions = <16 28>;
+            key-positions = <7 8>;
         };
 
         ctrl+v {
