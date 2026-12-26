@@ -38,7 +38,7 @@
         };
 
         ctrl+c {
-            bindings = <&kp C>;
+            bindings = <&kp LC(C)>;
             key-positions = <7 8>;
         };
 
